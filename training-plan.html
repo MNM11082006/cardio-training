@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>10-Week Cardio & Lung Training Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg0: #080b10;
+    --bg1: #0e1118;
+    --bg2: #141820;
+    --bg3: #1c2130;
+    --border: #242b3a;
+    --border-hi: #2e3850;
+    --green: #22c55e;
+    --green-dim: #15803d;
+    --green-glow: rgba(34,197,94,0.12);
+    --blue: #60a5fa;
+    --blue-dim: #1d4ed8;
+    --blue-glow: rgba(96,165,250,0.1);
+    --amber: #fbbf24;
+    --amber-dim: #92400e;
+    --amber-glow: rgba(251,191,36,0.1);
+    --red: #f87171;
+    --red-dim: #991b1b;
+    --red-glow: rgba(248,113,113,0.12);
+    --text0: #f0f4ff;
+    --text1: #9ba8c0;
+    --text2: #5a6680;
+    --font: 'Outfit', sans-serif;
+    --mono: 'IBM Plex Mono', monospace;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg0);
+    color: var(--text0);
+    font-family: var(--font);
+    font-size: 15px;
+    line-height: 1.65;
+    min-height: 100vh;
+  }
+
+  /* HEADER */
+  .site-header {
+    background: linear-gradient(180deg, #0c1525 0%, var(--bg0) 100%);
+    border-bottom: 1px solid var(--border);
+    padding: 48px 24px 36px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .site-header::before {
+    content: '';
+    position: absolute;
+    top: -60px; left: 50%; transform: translateX(-50%);
+    width: 600px; height: 200px;
+    background: radial-gradient(ellipse, rgba(34,197,94,0.07) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .header-tag {
+    display: inline-block;
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--green);
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    background: var(--green-glow);
+    border: 1px solid rgba(34,197,94,0.2);
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 16px;
+  }
+  .site-header h1 {
+    font-size: clamp(28px, 5vw, 46px);
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    color: var(--text0);
+    margin-bottom: 10px;
+  }
+  .site-header h1 span { color: var(--green); }
+  .header-sub {
+    font-size: 14px;
+    color: var(--text1);
+    max-width: 480px;
+    margin: 0 auto;
+    line-height: 1.6;
+  }
+  .header-meta {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 24px;
+    flex-wrap: wrap;
+  }
+  .meta-pill {
+    font-size: 12px;
+    color: var(--text1);
+    font-family: var(--mono);
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    padding: 5px 14px;
+    border-radius: 20px;
+  }
+  .meta-pill strong { color: var(--text0); }
+
+  /* ASTHMA ALERT */
+  .asthma-alert {
+    margin: 24px auto;
+    max-width: 860px;
+    padding: 0 16px;
+  }
+  .alert-inner {
+    background: rgba(248,113,113,0.05);
+    border: 1px solid rgba(248,113,113,0.3);
+    border-left: 3px solid var(--red);
+    border-radius: 10px;
+    padding: 18px 20px;
+  }
+  .alert-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .alert-dot {
+    width: 8px; height: 8px;
+    background: var(--red);
+    border-radius: 50%;
+    flex-shrink: 0;
+    animation: pulse-red 2s ease-in-out infinite;
+  }
+  @keyframes pulse-red {
+    0%,100% { box-shadow: 0 0 0 0 rgba(248,113,113,0.4); }
+    50% { box-shadow: 0 0 0 6px rgba(248,113,113,0); }
+  }
+  .alert-header strong {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--red);
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    font-family: var(--mono);
+  }
+  .alert-inner p {
+    font-size: 13.5px;
+    color: var(--text1);
+    line-height: 1.65;
+  }
+  .alert-inner p + p { margin-top: 6px; }
+  .alert-inner strong.inline { color: var(--text0); font-weight: 500; }
+
+  /* MAIN LAYOUT */
+  .main { max-width: 860px; margin: 0 auto; padding: 0 16px 64px; }
+
+  /* TABS */
+  .tabs-wrap {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--bg0);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 0;
+    margin-bottom: 28px;
+  }
+  .tabs {
+    display: flex;
+    gap: 4px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+  }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab-btn {
+    flex-shrink: 0;
+    background: transparent;
+    border: 1px solid transparent;
+    color: var(--text2);
+    font-family: var(--font);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 7px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all .18s;
+    white-space: nowrap;
+  }
+  .tab-btn:hover { color: var(--text1); background: var(--bg2); }
+  .tab-btn.active {
+    color: var(--green);
+    background: var(--green-glow);
+    border-color: rgba(34,197,94,0.2);
+  }
+  .tab-btn.tab-warn.active {
+    color: var(--red);
+    background: var(--red-glow);
+    border-color: rgba(248,113,113,0.2);
+  }
+
+  /* PANELS */
+  .panel { display: none; animation: fadein .2s ease; }
+  .panel.active { display: block; }
+  @keyframes fadein { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+  /* SECTION TITLES */
+  .section-head {
+    margin-bottom: 20px;
+  }
+  .section-head h2 {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--text0);
+    margin-bottom: 4px;
+  }
+  .section-head p {
+    font-size: 13px;
+    color: var(--text1);
+  }
+
+  /* PHASE OVERVIEW STRIP */
+  .phase-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+  .stat-card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .stat-val {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text0);
+    font-family: var(--mono);
+    letter-spacing: -0.02em;
+  }
+  .stat-lbl {
+    font-size: 11px;
+    color: var(--text2);
+    text-transform: uppercase;
+    letter-spacing: .07em;
+    margin-top: 3px;
+  }
+
+  /* INTENSITY BAR */
+  .intensity {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+  .intensity-lbl { font-size: 12px; color: var(--text2); min-width: 64px; }
+  .int-track {
+    flex: 1;
+    height: 4px;
+    background: var(--bg3);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .int-fill {
+    height: 100%;
+    border-radius: 4px;
+    background: var(--green);
+    transition: width .4s ease;
+  }
+  .int-fill.amber { background: var(--amber); }
+  .int-fill.red { background: var(--red); }
+
+  /* DAY CARDS */
+  .day-grid { display: flex; flex-direction: column; gap: 12px; }
+
+  .day-card {
+    background: var(--bg1);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .day-card-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border);
+    background: var(--bg2);
+  }
+  .day-icon {
+    width: 28px; height: 28px;
+    border-radius: 7px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px;
+    flex-shrink: 0;
+  }
+  .day-icon.green { background: var(--green-glow); }
+  .day-icon.amber { background: var(--amber-glow); }
+  .day-icon.blue  { background: var(--blue-glow); }
+  .day-icon.gray  { background: var(--bg3); }
+  .day-card-head span {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text0);
+    letter-spacing: .01em;
+  }
+  .day-card-body { padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
+
+  /* EXERCISE ROWS */
+  .ex-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: var(--text1);
+  }
+  .ex-tag {
+    flex-shrink: 0;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    padding: 3px 9px;
+    border-radius: 20px;
+    margin-top: 2px;
+    font-family: var(--mono);
+  }
+  .tag-g { background: rgba(34,197,94,0.1); color: var(--green); border: 1px solid rgba(34,197,94,0.2); }
+  .tag-b { background: rgba(96,165,250,0.1); color: var(--blue); border: 1px solid rgba(96,165,250,0.2); }
+  .tag-a { background: rgba(251,191,36,0.1); color: var(--amber); border: 1px solid rgba(251,191,36,0.2); }
+  .tag-r { background: rgba(248,113,113,0.1); color: var(--red); border: 1px solid rgba(248,113,113,0.2); }
+  .tag-dim { background: var(--bg3); color: var(--text2); border: 1px solid var(--border); }
+
+  /* TIP BOX */
+  .tip {
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-top: 12px;
+  }
+  .tip.green { background: rgba(34,197,94,0.05); border: 1px solid rgba(34,197,94,0.15); }
+  .tip.amber { background: rgba(251,191,36,0.05); border: 1px solid rgba(251,191,36,0.15); }
+  .tip.red   { background: rgba(248,113,113,0.05); border: 1px solid rgba(248,113,113,0.15); }
+  .tip.blue  { background: rgba(96,165,250,0.05); border: 1px solid rgba(96,165,250,0.15); }
+  .tip-title {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    font-family: var(--mono);
+    margin-bottom: 8px;
+  }
+  .tip.green .tip-title { color: var(--green); }
+  .tip.amber .tip-title { color: var(--amber); }
+  .tip.red   .tip-title { color: var(--red); }
+  .tip.blue  .tip-title { color: var(--blue); }
+  .tip p { font-size: 13.5px; color: var(--text1); line-height: 1.65; }
+  .tip p + p { margin-top: 6px; }
+  .tip strong { color: var(--text0); font-weight: 500; }
+
+  /* STEP LIST */
+  .step-list { display: flex; flex-direction: column; gap: 10px; }
+  .step-item {
+    display: flex; gap: 12px; align-items: flex-start;
+    font-size: 13.5px; color: var(--text1); line-height: 1.6;
+  }
+  .step-num {
+    flex-shrink: 0;
+    width: 24px; height: 24px;
+    background: var(--bg3);
+    border: 1px solid var(--border-hi);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text0);
+    font-family: var(--mono);
+    margin-top: 1px;
+  }
+  .step-item strong { color: var(--text0); font-weight: 500; }
+
+  /* STOP SIGNS */
+  .stop-grid { display: grid; gap: 10px; grid-template-columns: 1fr 1fr; }
+  @media (max-width: 560px) { .stop-grid { grid-template-columns: 1fr; } }
+  .stop-card {
+    background: rgba(248,113,113,0.04);
+    border: 1px solid rgba(248,113,113,0.2);
+    border-radius: 10px;
+    padding: 14px 15px;
+  }
+  .stop-card .icon { font-size: 18px; margin-bottom: 6px; }
+  .stop-card strong {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--red);
+    margin-bottom: 4px;
+  }
+  .stop-card p { font-size: 12.5px; color: var(--text1); line-height: 1.55; }
+
+  /* PUMP PROTOCOL */
+  .pump-sequence {
+    display: flex;
+    gap: 0;
+    margin: 16px 0;
+    position: relative;
+  }
+  .pump-sequence::before {
+    content: '';
+    position: absolute;
+    top: 20px; left: 20px; right: 20px;
+    height: 2px;
+    background: var(--border);
+    z-index: 0;
+  }
+  .pump-step {
+    flex: 1;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    padding: 0 6px;
+  }
+  .pump-circle {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    background: var(--bg2);
+    border: 2px solid var(--border-hi);
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 8px;
+    font-family: var(--mono);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--blue);
+    transition: all .2s;
+  }
+  .pump-circle.active-step {
+    border-color: var(--blue);
+    background: var(--blue-glow);
+    box-shadow: 0 0 0 4px rgba(96,165,250,0.1);
+  }
+  .pump-step-lbl { font-size: 11px; color: var(--text2); line-height: 1.4; }
+  .pump-step-lbl strong { display: block; color: var(--text0); font-size: 12px; margin-bottom: 2px; font-weight: 500; }
+
+  /* BREATHING EXERCISE CARDS */
+  .breath-card {
+    background: var(--bg1);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-bottom: 12px;
+  }
+  .breath-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text0);
+    margin-bottom: 4px;
+  }
+  .breath-sub {
+    font-size: 12px;
+    color: var(--text2);
+    font-family: var(--mono);
+    margin-bottom: 12px;
+  }
+  .breath-timing {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  .timing-block {
+    background: var(--bg3);
+    border: 1px solid var(--border-hi);
+    border-radius: 8px;
+    padding: 8px 12px;
+    text-align: center;
+    min-width: 70px;
+  }
+  .timing-num {
+    font-family: var(--mono);
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--green);
+    line-height: 1;
+    margin-bottom: 3px;
+  }
+  .timing-lbl { font-size: 10px; color: var(--text2); text-transform: uppercase; letter-spacing: .07em; }
+  .breath-desc { font-size: 13.5px; color: var(--text1); line-height: 1.65; }
+
+  /* ROOM TIPS */
+  .room-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+  @media (max-width: 500px) { .room-grid { grid-template-columns: 1fr; } }
+  .room-card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 15px;
+  }
+  .room-card .r-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text2);
+    text-transform: uppercase;
+    letter-spacing: .07em;
+    font-family: var(--mono);
+    margin-bottom: 6px;
+  }
+  .room-card p { font-size: 13px; color: var(--text1); line-height: 1.55; }
+
+  /* DIVIDERS */
+  .divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 24px 0;
+  }
+
+  /* FOOTER */
+  .site-footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 24px;
+    text-align: center;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .site-footer p { font-size: 12px; color: var(--text2); line-height: 1.7; }
+  .site-footer strong { color: var(--text1); font-weight: 500; }
+
+  /* RESPONSIVE */
+  @media (max-width: 520px) {
+    .phase-strip { grid-template-columns: repeat(3, 1fr); }
+    .pump-sequence { flex-wrap: wrap; gap: 12px; }
+    .pump-sequence::before { display: none; }
+    .pump-step { flex: 0 0 calc(50% - 6px); }
+  }
+  @media (max-width: 400px) {
+    .phase-strip { grid-template-columns: 1fr 1fr; }
+    .site-header h1 { font-size: 26px; }
+  }
+
+  /* NUTRITION BANNER */
+  .nutrition-banner {
+    background: rgba(251,191,36,0.05);
+    border: 1px solid rgba(251,191,36,0.2);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 24px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .nutrition-banner .nb-icon {
+    font-size: 18px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .nutrition-banner p { font-size: 13px; color: var(--text1); line-height: 1.6; }
+  .nutrition-banner p strong { color: var(--amber); font-weight: 500; }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="header-tag">Personal Training Plan</div>
+  <h1>10-Week <span>Cardio & Lung</span><br>Training Programme</h1>
+  <p class="header-sub">Designed for a 19-year-old male — underweight, asthma, 200m outdoor circuit. Progress at your own pace. Health comes first.</p>
+  <div class="header-meta">
+    <span class="meta-pill"><strong>200m</strong> circuit</span>
+    <span class="meta-pill"><strong>10</strong> weeks</span>
+    <span class="meta-pill"><strong>4</strong> days/week</span>
+    <span class="meta-pill"><strong>Asthma</strong> adapted</span>
+  </div>
+</header>
+
+<!-- ASTHMA ALERT -->
+<div class="asthma-alert">
+  <div class="alert-inner">
+    <div class="alert-header">
+      <span class="alert-dot"></span>
+      <strong>Important — read before starting</strong>
+    </div>
+    <p>Using a reliever pump multiple times a day for normal daily activity is a sign of <strong class="inline">poorly controlled asthma</strong>. This programme is adapted for your condition, but you should try to access a clinic or pharmacy as soon as possible. You likely need a <strong class="inline">preventer inhaler</strong> (daily steroid inhaler) in addition to your reliever. Without it, the reliever slowly loses effectiveness over time.</p>
+    <p style="margin-top:8px;">The good news: exercising outside in fresh air is genuinely better for your lungs than staying in a dusty room. Done correctly, this programme will strengthen your respiratory system over months.</p>
+  </div>
+</div>
+
+<!-- MAIN -->
+<main class="main">
+
+  <!-- TABS -->
+  <div class="tabs-wrap">
+    <div class="tabs">
+      <button class="tab-btn active" onclick="showTab('p1')">Phase 1<br><small style="font-size:10px;opacity:.6">Weeks 1–4</small></button>
+      <button class="tab-btn" onclick="showTab('p2')">Phase 2<br><small style="font-size:10px;opacity:.6">Weeks 5–7</small></button>
+      <button class="tab-btn" onclick="showTab('p3')">Phase 3<br><small style="font-size:10px;opacity:.6">Weeks 8–10</small></button>
+      <button class="tab-btn" onclick="showTab('breathing')">Breathing<br><small style="font-size:10px;opacity:.6">Daily</small></button>
+      <button class="tab-btn tab-warn" onclick="showTab('asthma')">Asthma Guide<br><small style="font-size:10px;opacity:.6">Critical</small></button>
+    </div>
+  </div>
+
+  <!-- ===================== PHASE 1 ===================== -->
+  <section class="panel active" id="p1">
+    <div class="section-head">
+      <h2>Phase 1 — Foundation Walking</h2>
+      <p>Build the habit. Introduce your body to regular outdoor movement. No intensity.</p>
+    </div>
+
+    <div class="phase-strip">
+      <div class="stat-card"><div class="stat-val">4</div><div class="stat-lbl">days / week</div></div>
+      <div class="stat-card"><div class="stat-val">4–8</div><div class="stat-lbl">laps per session</div></div>
+      <div class="stat-card"><div class="stat-val">20–30</div><div class="stat-lbl">minutes total</div></div>
+    </div>
+
+    <div class="intensity">
+      <span class="intensity-lbl">Intensity</span>
+      <div class="int-track"><div class="int-fill" style="width:18%"></div></div>
+      <span class="intensity-lbl" style="min-width:auto;color:var(--green);font-family:var(--mono);font-size:12px;">Low</span>
+    </div>
+
+    <div class="nutrition-banner">
+      <span class="nb-icon">⚠</span>
+      <p><strong>Nutrition rule for all phases:</strong> Never train on a completely empty stomach if food is available. Even a piece of bread, crackers, or fruit is enough. If no food is available at all — walking only, no jogging, no pushing. Dizziness = sit down on the ground immediately.</p>
+    </div>
+
+    <div class="day-grid">
+
+      <div class="day-card">
+        <div class="day-card-head">
+          <div class="day-icon green">🏃</div>
+          <span>Training Days — Mon · Wed · Fri · Sat</span>
+        </div>
+        <div class="day-card-body">
+          <div class="ex-row"><span class="ex-tag tag-b">Pump</span><span><strong>15–20 minutes before leaving:</strong> Take 2 puffs of your reliever inhaler. Every single session. This is not overuse — it is the correct protocol for exercise with asthma.</span></div>
+          <div class="ex-row"><span class="ex-tag tag-g">Breathing</span><span>5 minutes of diaphragm breathing outside before moving (see Breathing tab for instructions)</span></div>
+          <div class="ex-row"><span class="ex-tag tag-g">Walk</span><span>Brisk walk — 4 laps of the 200m circle (800m total). Pace: comfortable enough to speak a full sentence. Breathe only through your nose.</span></div>
+          <div class="ex-row"><span class="ex-tag tag-g">Progress</span><span>Week 3: increase to 6 laps. Week 4: try 8 laps if energy allows. Never force it — consistency matters more than distance this phase.</span></div>
+          <div class="ex-row"><span class="ex-tag tag-dim">Cool-down</span><span>2 min slow walk, then stretch: calves 30 sec each leg, gentle chest opener (arms back, breathe in deep)</span></div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-card-head">
+          <div class="day-icon gray">💤</div>
+          <span>Rest Days — Tue · Thu · Sun</span>
+        </div>
+        <div class="day-card-body">
+          <div class="ex-row"><span class="ex-tag tag-dim">Rest</span><span>No structured exercise. An optional 10-minute gentle walk for mental decompression is fine. Rest is not laziness — it is when the lungs and cardiovascular system actually adapt and strengthen.</span></div>
+          <div class="ex-row"><span class="ex-tag tag-g">Breathing</span><span>Still do the daily breathing exercises (5–8 min). These can be done seated outside or anywhere with cleaner air than the room.</span></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="tip green" style="margin-top:16px;">
+      <div class="tip-title">Phase 1 goal</div>
+      <p>Not fitness — habit. Getting outside 4 times a week consistently is the entire objective of this phase. The body is adapting physiologically even at low intensity. If you miss a day, it's fine. If you miss a week, restart phase 1 from the beginning without guilt.</p>
+    </div>
+  </section>
+
+  <!-- ===================== PHASE 2 ===================== -->
+  <section class="panel" id="p2">
+    <div class="section-head">
+      <h2>Phase 2 — Walk / Jog Intervals</h2>
+      <p>Introduce jogging in short bursts. Breathing control is more important than speed.</p>
+    </div>
+
+    <div class="phase-strip">
+      <div class="stat-card"><div class="stat-val">4</div><div class="stat-lbl">days / week</div></div>
+      <div class="stat-card"><div class="stat-val">6–10</div><div class="stat-lbl">laps per session</div></div>
+      <div class="stat-card"><div class="stat-val">25–35</div><div class="stat-lbl">minutes total</div></div>
+    </div>
+
+    <div class="intensity">
+      <span class="intensity-lbl">Intensity</span>
+      <div class="int-track"><div class="int-fill amber" style="width:38%"></div></div>
+      <span class="intensity-lbl" style="min-width:auto;color:var(--amber);font-family:var(--mono);font-size:12px;">Low–Moderate</span>
+    </div>
+
+    <div class="tip amber" style="margin-bottom:20px;">
+      <div class="tip-title">Asthma note for this phase</div>
+      <p><strong>The first 6–8 minutes of exercise are the highest-risk window for bronchospasm.</strong> The slow 3-lap warm-up below is mandatory, not optional. Do not skip to the jogging section. If you experience wheeze during the warm-up, switch to walking only for the entire session.</p>
+    </div>
+
+    <div class="day-grid">
+
+      <div class="day-card">
+        <div class="day-card-head">
+          <div class="day-icon amber">⚡</div>
+          <span>Training Days — Mon · Wed · Fri · Sat</span>
+        </div>
+        <div class="day-card-body">
+          <div class="ex-row"><span class="ex-tag tag-b">Pump</span><span><strong>15–20 min before:</strong> 2 puffs reliever inhaler. Never skip this step.</span></div>
+          <div class="ex-row"><span class="ex-tag tag-g">Breathing</span><span>5 min diaphragm warm-up outside (see Breathing tab)</span></div>
+          <div class="ex-row"><span class="ex-tag tag-g">Warm-up</span><span>Laps 1–3: Slow walk only. This is the asthma protection window. Nose breathing only.</span></div>
+          <div class="ex-row"><span class="ex-tag tag-a">Lap 4</span><span>Light jog — slow shuffle pace. Breathe in through nose for 3 footsteps, out through nose (or pursed lips) for 3 footsteps.</span></div>
+          <div class="ex-row"><span class="ex-tag tag-g">Lap 5</span><span>Brisk walk — active recovery. Use this lap to bring breathing fully back to normal before jogging again.</span></div>
+          <div class="ex-row"><span class="ex-tag tag-a">Lap 6</span><span>Light jog again, same rhythmic breathing. If breathing feels laboured — slow to a walk. Pace is always secondary to breathing control.</span></div>
+          <div class="ex-row"><span class="ex-tag tag-g">Laps 7–8</span><span>Walk–jog–walk–jog repeat. Week 6–7: try to add 1–2 more laps if energy is good. Skip if fatigued — do not push on bad nutrition days.</span></div>
+          <div class="ex-row"><span class="ex-tag tag-dim">Cool-down</span><span>3 min walk + stretches: calves, quads, hip flexors, 30 sec each. Finish with 5 slow pursed-lip exhales.</span></div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-card-head">
+          <div class="day-icon gray">💤</div>
+          <span>Rest Days — Tue · Thu · Sun</span>
+        </div>
+        <div class="day-card-body">
+          <div class="ex-row"><span class="ex-tag tag-dim">Rest</span><span>Full rest. The walk-jog intervals are taxing on a body with limited nutrition. Rest is non-negotiable. Check how you feel the day after each session: soreness and tiredness are fine, weakness or nausea means scale back to Phase 1 for that week.</span></div>
+          <div class="ex-row"><span class="ex-tag tag-g">Breathing</span><span>Daily breathing exercises (5–8 min) — continue every day regardless of exercise or rest</span></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="tip green" style="margin-top:16px;">
+      <div class="tip-title">Key rule — nose breathing over mouth breathing</div>
+      <p>Breathing through the nose warms, humidifies and filters air before it hits already-inflamed airways. Mouth breathing during jogging sends cold, dry, unfiltered air directly into the bronchial tubes — one of the most common triggers of exercise-induced asthma. <strong>If you cannot maintain nasal breathing while jogging, you are going too fast. Slow down.</strong> This will feel frustratingly slow at first. It is correct.</p>
+    </div>
+  </section>
+
+  <!-- ===================== PHASE 3 ===================== -->
+  <section class="panel" id="p3">
+    <div class="section-head">
+      <h2>Phase 3 — Building Endurance</h2>
+      <p>Longer continuous jogging, stronger lungs, meaningful cardiovascular gains.</p>
+    </div>
+
+    <div class="phase-strip">
+      <div class="stat-card"><div class="stat-val">4–5</div><div class="stat-lbl">days / week</div></div>
+      <div class="stat-card"><div class="stat-val">8–14</div><div class="stat-lbl">laps per session</div></div>
+      <div class="stat-card"><div class="stat-val">30–45</div><div class="stat-lbl">minutes total</div></div>
+    </div>
+
+    <div class="intensity">
+      <span class="intensity-lbl">Intensity</span>
+      <div class="int-track"><div class="int-fill amber" style="width:60%"></div></div>
+      <span class="intensity-lbl" style="min-width:auto;color:var(--amber);font-family:var(--mono);font-size:12px;">Moderate</span>
+    </div>
+
+    <div class="tip amber" style="margin-bottom:20px;">
+      <div class="tip-title">Only start phase 3 if</div>
+      <p>You can complete 6 laps of walk-jog intervals from Phase 2 with no wheeze during or after, and no pump needed mid-session for 3 or more consecutive sessions. If not there yet, stay in Phase 2 an extra 1–2 weeks. There is no timeline pressure.</p>
+    </div>
+
+    <div class="day-grid">
+
+      <div class="day-card">
+        <div class="day-card-head">
+          <div class="day-icon green">🏃</div>
+          <span>Easy Run Days — Mon · Wed · Fri</span>
+        </div>
+        <div class="day-card-body">
+          <div class="ex-row"><span class="ex-tag tag-b">Pump</span><span>2 puffs reliever 15–20 min before every session. No exceptions.</span></div>
+          <div class="ex-row"><span class="ex-tag tag-g">Breathing warm-up</span><span>5 min diaphragm breathing outside</span></div>
+          <div class="ex-row"><span class="ex-tag tag-g">Walk warm-up</span><span>3 laps slow walking. Mandatory. Protects airways during the high-risk window.</span></div>
+          <div class="ex-row"><span class="ex-tag tag-a">Main set</span><span>6–8 laps continuous slow jog. Target 60–70% effort — you should be able to speak short sentences. If needed, walk 1 lap then resume jogging. That is still a complete session.</span></div>
+          <div class="ex-row"><span class="ex-tag tag-g">Progression</span><span>Add 1 lap per week when 3 consecutive sessions feel comfortable. Goal by week 10: 10 laps continuous jog (2km) without stopping.</span></div>
+          <div class="ex-row"><span class="ex-tag tag-dim">Cool-down</span><span>2 laps slow walk. Full stretch: calves, quads, hamstrings, hip flexors, chest. 30 sec each. End with box breathing (see Breathing tab).</span></div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-card-head">
+          <div class="day-icon blue">🚶</div>
+          <span>Long Walk Day — Saturday</span>
+        </div>
+        <div class="day-card-body">
+          <div class="ex-row"><span class="ex-tag tag-g">Walk</span><span>10–14 laps continuous brisk walking (2–2.8km). Low intensity — no jogging. This builds aerobic base and lung capacity without high caloric cost. Use this day to practice rhythmic breathing the full time.</span></div>
+          <div class="ex-row"><span class="ex-tag tag-g">Breathing</span><span>Try to nose-breathe the entire walk, even when pace increases. This is lung conditioning, not cardio — take it easy.</span></div>
+        </div>
+      </div>
+
+      <div class="day-card">
+        <div class="day-card-head">
+          <div class="day-icon gray">💤</div>
+          <span>Rest Days — minimum 2 per week</span>
+        </div>
+        <div class="day-card-body">
+          <div class="ex-row"><span class="ex-tag tag-dim">Rest</span><span>If adding a 5th day, keep it to a 10–15 min light walk only. Drop the 5th day entirely if sleep was poor or energy is low. Rest is not optional with limited nutrition. The body repairs and adapts during rest — not during training.</span></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="tip green" style="margin-top:16px;">
+      <div class="tip-title">Progress signs by week 10</div>
+      <p>Resting breathing rate will slow noticeably. Walking stairs or inclines feels easier. You will wake up less groggy. The pump will be needed less during exercise. These are real adaptations — they happen even with limited nutrition because they are primarily nervous system and muscle efficiency gains, not mass-dependent.</p>
+    </div>
+
+    <div class="tip amber" style="margin-top:12px;">
+      <div class="tip-title">Bad weeks happen — protocol</div>
+      <p>If there is a week of very poor nutrition, high stress, or poor sleep: <strong>drop back to Phase 2 for that week.</strong> No setback. Progress is not linear, especially under difficult home circumstances. Returning to an easier phase is intelligent training, not failure.</p>
+    </div>
+  </section>
+
+  <!-- ===================== BREATHING ===================== -->
+  <section class="panel" id="breathing">
+    <div class="section-head">
+      <h2>Daily Breathing Exercises</h2>
+      <p>5–8 minutes every day without exception. Do these outside in fresh air, not in the room.</p>
+    </div>
+
+    <div class="tip blue" style="margin-bottom:20px;">
+      <div class="tip-title">Why these matter with asthma</div>
+      <p>Most people in stressful, confined environments develop shallow chest breathing, which increases airway reactivity over time. These exercises retrain the diaphragm, reduce respiratory rate, and build the breathing muscle control needed for safe exercise. They also activate the parasympathetic nervous system — the calming branch — which is important in a high-stress home environment.</p>
+    </div>
+
+    <div class="breath-card">
+      <div class="breath-title">1. Diaphragm breathing</div>
+      <div class="breath-sub">Do first · 3 minutes · 15–20 repetitions</div>
+      <div class="breath-timing">
+        <div class="timing-block"><div class="timing-num">4</div><div class="timing-lbl">Inhale</div></div>
+        <div class="timing-block"><div class="timing-num">1</div><div class="timing-lbl">Hold</div></div>
+        <div class="timing-block"><div class="timing-num">6</div><div class="timing-lbl">Exhale</div></div>
+      </div>
+      <p class="breath-desc">Sit upright, hand on belly. Inhale slowly through the nose — belly should rise, chest stays as still as possible. Hold 1 count. Exhale slowly through the mouth. Belly falls. The longer exhale activates the vagus nerve and slows the heart rate. Repeat 15–20 times. This is the single most important exercise for rebuilding lung volume.</p>
+    </div>
+
+    <div class="breath-card">
+      <div class="breath-title">2. Pursed lip breathing</div>
+      <div class="breath-sub">Do second · 2 minutes · Use during exercise when breathless</div>
+      <div class="breath-timing">
+        <div class="timing-block"><div class="timing-num">2</div><div class="timing-lbl">Inhale (nose)</div></div>
+        <div class="timing-block"><div class="timing-num">4–6</div><div class="timing-lbl">Exhale (pursed)</div></div>
+      </div>
+      <p class="breath-desc">Inhale through the nose for 2 counts. Purse your lips like you are blowing out a candle — exhale slowly for 4–6 counts against that resistance. This creates back-pressure that keeps small airways open, which is particularly beneficial for asthmatic airways. Use this during jogging intervals when you feel breathless — it recovers breath faster than gasping through the mouth.</p>
+    </div>
+
+    <div class="breath-card">
+      <div class="breath-title">3. Box breathing</div>
+      <div class="breath-sub">Do third · 2 minutes · Also use after returning home from exercise</div>
+      <div class="breath-timing">
+        <div class="timing-block"><div class="timing-num">4</div><div class="timing-lbl">Inhale</div></div>
+        <div class="timing-block"><div class="timing-num">4</div><div class="timing-lbl">Hold in</div></div>
+        <div class="timing-block"><div class="timing-num">4</div><div class="timing-lbl">Exhale</div></div>
+        <div class="timing-block"><div class="timing-num">4</div><div class="timing-lbl">Hold out</div></div>
+      </div>
+      <p class="breath-desc">Used by military and first responders for stress regulation. Inhale through nose 4 counts → hold 4 → exhale through mouth 4 → hold empty 4. Repeat 4–6 cycles. This is the most effective breathing technique for managing the chronic cortisol elevation that comes with a stressful home environment. It also helps the body come down from exercise and aids recovery. Do it after coming home from every session.</p>
+    </div>
+
+    <div class="breath-card">
+      <div class="breath-title">4. Rhythmic breathing — for use during jogging</div>
+      <div class="breath-sub">In · 2 · 3 steps → Out · 2 · 3 steps · Nose only if possible</div>
+      <div class="breath-timing">
+        <div class="timing-block"><div class="timing-num">3</div><div class="timing-lbl">Steps in</div></div>
+        <div class="timing-block"><div class="timing-num">3</div><div class="timing-lbl">Steps out</div></div>
+      </div>
+      <p class="breath-desc">Inhale through the nose for 3 footsteps, exhale for 3 footsteps. This prevents the side stitch (sharp cramp under the ribs) common in untrained runners and regulates oxygen intake. If you cannot maintain this rhythm while jogging, your pace is too fast — slow down until the rhythm re-establishes itself. The rhythm is the speed limit. Never change the breathing pattern to match the pace; always change the pace to match the breathing.</p>
+    </div>
+
+  </section>
+
+  <!-- ===================== ASTHMA GUIDE ===================== -->
+  <section class="panel" id="asthma">
+    <div class="section-head">
+      <h2>Asthma Guide</h2>
+      <p>How to exercise safely. What to watch for. What to do if something goes wrong.</p>
+    </div>
+
+    <!-- PRE-EXERCISE PROTOCOL -->
+    <h3 style="font-size:15px;font-weight:600;color:var(--text0);margin-bottom:14px;">Pre-exercise pump protocol — every session</h3>
+    <div class="pump-sequence">
+      <div class="pump-step">
+        <div class="pump-circle active-step">15<br><span style="font-size:9px;font-weight:400;">min</span></div>
+        <div class="pump-step-lbl"><strong>Take 2 puffs</strong>reliever inhaler before leaving</div>
+      </div>
+      <div class="pump-step">
+        <div class="pump-circle">0</div>
+        <div class="pump-step-lbl"><strong>Arrive outside</strong>breathing exercises start</div>
+      </div>
+      <div class="pump-step">
+        <div class="pump-circle">+5</div>
+        <div class="pump-step-lbl"><strong>Begin walk</strong>warm-up laps only</div>
+      </div>
+      <div class="pump-step">
+        <div class="pump-circle">+15</div>
+        <div class="pump-step-lbl"><strong>Jogging</strong>safe to start if no wheeze</div>
+      </div>
+    </div>
+    <p style="font-size:12.5px;color:var(--text2);margin-bottom:24px;font-family:var(--mono);">Pump stays in pocket or nearby at all times. Never leave it in the room.</p>
+
+    <hr class="divider">
+
+    <!-- STOP SIGNS -->
+    <h3 style="font-size:15px;font-weight:600;color:var(--red);margin-bottom:14px;">Stop immediately if you experience any of these</h3>
+    <div class="stop-grid">
+      <div class="stop-card">
+        <div class="icon">🫁</div>
+        <strong>Chest tightness</strong>
+        <p>That doesn't ease within 60 seconds of slowing to a walk. Different from the normal breathlessness of exercise.</p>
+      </div>
+      <div class="stop-card">
+        <div class="icon">🔊</div>
+        <strong>Audible wheeze</strong>
+        <p>Any whistling or wheezing sound when breathing during exercise. Stop and do not attempt to push through it.</p>
+      </div>
+      <div class="stop-card">
+        <div class="icon">😤</div>
+        <strong>Unable to get a full breath in</strong>
+        <p>The feeling of air being blocked on inhale — different from the breathlessness of effort, which improves quickly when you slow down.</p>
+      </div>
+      <div class="stop-card">
+        <div class="icon">🌀</div>
+        <strong>Coughing that won't stop</strong>
+        <p>Persistent coughing is a bronchospasm sign in asthma. Stop moving, stand upright, do not bend over.</p>
+      </div>
+    </div>
+
+    <div class="tip red" style="margin-top:16px;">
+      <div class="tip-title">If symptoms occur during exercise — exact steps</div>
+      <p><strong>1.</strong> Stop immediately and stand upright. Do not sit, do not bend over — upright posture keeps airways most open.</p>
+      <p><strong>2.</strong> Take 2 puffs of your reliever inhaler.</p>
+      <p><strong>3.</strong> Wait 5 full minutes. Do nothing else — just stand and focus on slow, controlled breathing.</p>
+      <p><strong>4.</strong> If no improvement after 5 minutes: take 2 more puffs and return home. End session.</p>
+      <p><strong>5.</strong> If you take 4+ puffs and still have chest tightness or cannot breathe properly: seek emergency medical help immediately. This is a medical emergency.</p>
+    </div>
+
+    <hr class="divider">
+
+    <!-- NORMAL VS ASTHMA BREATHLESSNESS -->
+    <h3 style="font-size:15px;font-weight:600;color:var(--text0);margin-bottom:14px;">Normal breathlessness vs asthma breathlessness</h3>
+    <div class="day-grid" style="gap:10px;">
+      <div class="day-card">
+        <div class="day-card-head">
+          <div class="day-icon green">✓</div>
+          <span>Normal exercise breathlessness — continue</span>
+        </div>
+        <div class="day-card-body">
+          <div class="ex-row"><span class="ex-tag tag-g">Sign</span><span>Breathing hard, needing more air, can't speak full sentences during jogging</span></div>
+          <div class="ex-row"><span class="ex-tag tag-g">Key test</span><span>Slowing to a walk causes breathing to improve and normalise within 30–60 seconds</span></div>
+          <div class="ex-row"><span class="ex-tag tag-g">Action</span><span>Slow to walking pace. Breathe using pursed lips. Continue session once recovered.</span></div>
+        </div>
+      </div>
+      <div class="day-card">
+        <div class="day-card-head">
+          <div class="day-icon" style="background:var(--red-glow);">✗</div>
+          <span>Asthma breathlessness — stop</span>
+        </div>
+        <div class="day-card-body">
+          <div class="ex-row"><span class="ex-tag tag-r">Sign</span><span>Tightness in the chest, wheeze, feeling of air being blocked, or breathing does not recover after slowing down</span></div>
+          <div class="ex-row"><span class="ex-tag tag-r">Key test</span><span>Slowing to a walk does NOT significantly improve the breathing within 60 seconds</span></div>
+          <div class="ex-row"><span class="ex-tag tag-r">Action</span><span>Stop. Stand upright. 2 puffs. Follow the emergency steps above.</span></div>
+        </div>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- ROOM & ENVIRONMENT -->
+    <h3 style="font-size:15px;font-weight:600;color:var(--text0);margin-bottom:6px;">Managing the room environment</h3>
+    <p style="font-size:13px;color:var(--text1);margin-bottom:14px;">The dusty, unventilated room is the primary source of constant airway inflammation. These low-cost steps reduce the overnight trigger load — which is likely why mornings require the most pump use.</p>
+    <div class="room-grid">
+      <div class="room-card">
+        <div class="r-label">Sleep</div>
+        <p>Keep a lightly damp cloth or folded T-shirt loosely over your nose and mouth while sleeping. This filters and humidifies air at the point of entry.</p>
+      </div>
+      <div class="room-card">
+        <div class="r-label">Ventilation</div>
+        <p>Open any door or window whenever safe to do so — even briefly, morning and evening. Stale air with suspended dust particles is far more irritating than outdoor air.</p>
+      </div>
+      <div class="room-card">
+        <div class="r-label">Footwear</div>
+        <p>Keep shoes outside the room if possible. Shoes are a major source of tracked-in particles that become airborne in a small, unventilated space.</p>
+      </div>
+      <div class="room-card">
+        <div class="r-label">Bedding</div>
+        <p>Keep bedding off the floor. Floor-level bedding collects the most dust and is closest to stirred-up particles during movement.</p>
+      </div>
+      <div class="room-card">
+        <div class="r-label">Morning routine</div>
+        <p>The breathing exercises each morning should always be done outside, never in the room. Mornings after sleeping in the room are the highest-trigger time.</p>
+      </div>
+      <div class="room-card">
+        <div class="r-label">Medical access</div>
+        <p>Pump use 3+ times a week for daily activity (not exercise) is the clinical threshold for needing a preventer inhaler. If any clinic or pharmacy access becomes possible, this is the priority.</p>
+      </div>
+    </div>
+
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <p><strong>This plan is adapted for a specific individual's circumstances.</strong> It is not a substitute for medical care. If asthma symptoms worsen significantly, access emergency services or a clinic. Pump use for daily symptoms 3+ times a week indicates poorly controlled asthma that warrants medical review. You deserve proper healthcare.</p>
+  <p style="margin-top:8px;color:var(--text2);font-family:var(--mono);font-size:11px;">10-week cardio & lung programme · asthma-adapted · 200m circuit</p>
+</footer>
+
+<script>
+  function showTab(id) {
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    const idx = ['p1','p2','p3','breathing','asthma'].indexOf(id);
+    document.querySelectorAll('.tab-btn')[idx].classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+</script>
+
+</body>
+</html>
